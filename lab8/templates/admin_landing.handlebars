@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Page</title>
+</head>
+<body>
+    <h1>Administrator Page</h1>
+    
+    <p>Welcome admin user {{ username }}</p>
+    
+    {{#if message}}
+    <div style="color: red;">
+        
+        {{ message }}
+    </div>
+    {{/if}}
+    
+    <div>
+        <a href="/logout">Logout</a>
+    </div>
+</body>
+</html>
